@@ -1,0 +1,27 @@
+#include<stdio.h>
+int main(){
+    int count=0;
+    int n;
+printf("enter the no of elements to store in the array:\n");
+scanf("%d",&n);
+int array[n];
+printf("input %d no of elements in the array:\n",n);
+for(int i=0; i<n; i++)
+{
+    printf("element - %d:",i);
+    scanf("%d",&array[i]);
+}
+    for(int i=0;i<n;i++)
+    {
+        for(int j=i+1;j<n;j++)
+        {
+            if(array[i]==array[j])
+            {
+                count++;
+                break;
+            }
+        }
+    }
+printf("total no of duplicates elements found in the array:%d",count);
+return 0;
+}
